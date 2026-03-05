@@ -1,0 +1,36 @@
+main {
+    display: grid;
+    grid-template-areas: 
+    "h h h"
+    "b k j";
+}
+#bal {
+    border: 2px solid black;
+    grid-area: b;
+}
+#jobb {
+    border: 2px solid black;
+    grid-area: j;
+}
+header {
+    border: 2px solid black;
+    grid-area: h;
+}
+#csonak {
+     display: flex;
+     justify-content: space-between;
+     align-items: center;
+    border: 2px solid black;
+    grid-area: k;
+    background-color: aqua;
+    text-align: left;
+    
+}
+#csonak img {
+    cursor:grab;
+}
+aside img {
+    width: 100%;
+    max-width: 150px;
+    cursor:grab;
+}
